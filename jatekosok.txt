@@ -1,0 +1,10 @@
+PL-101|ShadowFox|ApexWolves|Valorant|2450|18|true
+PL-102|CyberNinja|NeonTitans|CS2|3100|24|true
+PL-103|IronWolf|ApexWolves|Valorant|1850|12|false
+PL-104|Valkyrie|StormBreakers|LoL|2900|22|true
+PL-105|BlazeHunter|NeonTitans|CS2|1400|9|false
+PL-106|FrostByte|StormBreakers|LoL|3450|29|true
+PL-107|NovaSpark|ApexWolves|CS2|2100|15|true
+PL-108|EchoZero|PhantomSquad|Valorant|2780|20|true
+PL-109|RoguePulse|PhantomSquad|LoL|1620|11|false
+PL-110|TitanCore|NeonTitans|Valorant|3250|26|true
