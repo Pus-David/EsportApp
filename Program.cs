@@ -4,7 +4,7 @@ using System.Globalization;
 List<Jatekos> jatekosok = new List<Jatekos>();
 foreach (var sor in File.ReadAllLines("jatekosok.txt").Skip(1))
 {
-    string[] adatok = sor.Split('|');
+    string[] adatok = sor.Split("|");
     Jatekos j = new Jatekos(
         adatok[0],
         adatok[1],
@@ -24,7 +24,7 @@ Console.WriteLine($"Beolvasott játékosok száma: {jatekosok.Count} fő");
 
 Console.WriteLine("\n1. Szűrés és egyedi értékek:");
 
-int aktivDb = jatekosok.Where(j => j.Aktiv && j.Pontszam >= 2500).Count();
+int aktivDb = jatekosok.Where(j => j.Aktiv == true && j.Pontszam >= 2500).Count();
 
 Console.WriteLine($"Aktív, legalább 2500 pontos játékosok: {aktivDb} fő");
 

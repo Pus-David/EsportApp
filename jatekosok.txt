@@ -1,3 +1,4 @@
+Azonosito|JatekosNev|Csapat|Jatek|Pontszam|Gyozelmek|Aktiv
 PL-101|ShadowFox|ApexWolves|Valorant|2450|18|true
 PL-102|CyberNinja|NeonTitans|CS2|3100|24|true
 PL-103|IronWolf|ApexWolves|Valorant|1850|12|false
